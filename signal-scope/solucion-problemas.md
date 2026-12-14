@@ -357,7 +357,7 @@ No. Todo vive en tu equipo; el detalle está en
 
 **¿Puedo usar SignalScope sin licencia?**
 Sí. Sin licencia funciona en el plan Starter, gratis y sin vencimiento, con
-hasta 45 registros. Lo que permite cada plan está en [Planes](./planes).
+hasta 30 registros. Lo que permite cada plan está en [Planes](./planes).
 
 **¿Puedo usar mi licencia en más de una PC?**
 Según el cupo de equipos de tu licencia, que ves en la vista Licencia. Para

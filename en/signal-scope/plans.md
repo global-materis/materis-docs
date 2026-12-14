@@ -8,7 +8,7 @@ sentinel, the Map and the tools—works the same on every plan.
 
 | | Starter | Expansion | Advanced |
 |---|---|---|---|
-| Records | 45 | 200 | 500 |
+| Records | 30 | 250 | 500 |
 | Map nodes | 1 | Unlimited | Unlimited |
 | Topology | No | Yes | Yes |
 | Snapshots | No | Yes | Yes |
@@ -52,7 +52,7 @@ and the **Snapshots** selector in the top bar, and on **Snapshots** and
 
 When the project fills its records, the app won't add another. The sign-in
 window for a new radio says so before you try: **"You've reached your plan's
-limit of 45 records."** (with your plan's number). If you try anyway, or move
+limit of 30 records."** (with your plan's number). If you try anyway, or move
 a device to References, the **"Your plan's limit"** notice appears, with a
 **See plans** link. On Starter you can't register a second Map node either,
 and the app tells you your plan allows one node.

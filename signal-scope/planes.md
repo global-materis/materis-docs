@@ -8,7 +8,7 @@ Mapa y las herramientas— funciona igual en todos los planes.
 
 | | Starter | Expansion | Advanced |
 |---|---|---|---|
-| Registros | 45 | 200 | 500 |
+| Registros | 30 | 250 | 500 |
 | Nodos del Mapa | 1 | Sin límite | Sin límite |
 | Topología | No | Sí | Sí |
 | Snapshots | No | Sí | Sí |
@@ -51,7 +51,7 @@ selector de **Snapshots** de la barra superior, y en **Snapshots** y
 
 Cuando el proyecto llena sus registros, la app no deja añadir otro. La
 ventana de inicio de sesión de un radio nuevo lo dice antes de que lo
-intentes: **"Llegaste al tope de 45 registros de tu plan."** (con el número de
+intentes: **"Llegaste al tope de 30 registros de tu plan."** (con el número de
 tu plan). Si aun así lo intentas, o pasas un equipo a Referentes, aparece el
 aviso **"Límite de tu plan"**, con un enlace a **Ver planes**. Con Starter,
 registrar un segundo nodo en el Mapa tampoco se puede, y la app avisa de que

@@ -361,7 +361,7 @@ No. Everything lives on your machine; the details are in
 
 **Can I use SignalScope without a license?**
 Yes. Without a license it runs on the Starter plan, free and with no expiry,
-with up to 45 records. What each plan includes is in [Plans](./plans).
+with up to 30 records. What each plan includes is in [Plans](./plans).
 
 **Can I use my license on more than one PC?**
 Up to your license's device quota, shown in the License view. To move
