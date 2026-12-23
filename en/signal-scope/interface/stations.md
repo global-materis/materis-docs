@@ -199,6 +199,11 @@ uncheck the ones that did not go down for that reason, pick the label (**No
 power** by default) and press **Label**. Each device loses the label when it
 comes back.
 
+If the sentinel saw several go down at once, the
+[Group outage](../sentinel#what-it-watches) alert brings **Label…**, which opens
+this same list with the group's stations checked and the ones that were already
+absent for another reason unchecked.
+
 ### Hide while absent and Close session
 
 - **Hide while absent** only shows up while the device is **absent**. It removes it from the

@@ -17,7 +17,7 @@ now**.
 
 ### What it watches
 
-Fifteen events with ten switches. Five events have no switch of their own and
+Sixteen events with ten switches. Six events have no switch of their own and
 inherit their partner's, because they are the same watch told a different
 way:
 
@@ -26,6 +26,7 @@ way:
 | **Node down** | All the APs of a Map node go down at once, and there are at least two. It is reported **once for the node**, with how many devices were left without service, instead of one alert per AP. *(Inherits the "Session down" switch.)* |
 | **Access point down** | An AP that was online stops answering. It is reported **once for the node**, with how many stations it drags along, instead of one alert per client. *(Inherits the "Session down" switch.)* |
 | **AP without stations** | The AP still answers, but has had none of its stations for more than two minutes. It only reports an AP that had at least two. A DFS channel change empties the sector for a minute and doesn't get to report. *(Inherits the "Session down" switch.)* |
+| **Group outage** | **Three or more stations of the same AP go down within three minutes** and the AP still answers. It is reported **once for the AP** instead of one alert per station, and the alert follows the group: it adds the ones that go down later and drops the ones that come back. It doesn't say it is a power cut, only that they coincide: **Label…** opens the AP's [group label](./interface/stations#as-a-group-from-the-ap) with the group's stations already checked. The ones you label stop counting in the alert. *(Inherits the "Session down" switch.)* |
 | **References not answering** | A target in [References](./interface/detected-and-others#references-what-you-look-at-for-contrast) with monitoring on stopped answering the ping. It reports after two failed checks in a row, and never for one that has never answered. |
 | **A watched device's IP is taken by another** | That IP answers, but there is a different MAC behind it. *(Inherits the "References not answering" switch.)* |
 | **Session down** | A station that was online stops answering. Anything that never connected is not reported. |

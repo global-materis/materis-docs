@@ -16,7 +16,7 @@ el Monitor y en el Mapa. Su número dice **cuántos equipos están rotos ahora**
 
 ### Qué vigila
 
-Quince eventos con diez interruptores. Cinco eventos no tienen interruptor
+Dieciséis eventos con diez interruptores. Seis eventos no tienen interruptor
 propio y heredan el de su pareja, porque son la misma vigilancia contada de
 otra forma:
 
@@ -25,6 +25,7 @@ otra forma:
 | **Nodo caído** | Caen a la vez todos los AP de un nodo del Mapa, y son al menos dos. Se avisa **una vez por el nodo**, con cuántos equipos quedaron sin servicio, en lugar de una alerta por cada AP. *(Hereda el interruptor de "Sesión caída".)* |
 | **Punto de acceso caído** | Un AP que estaba en línea deja de responder. Se avisa **una vez por el nodo**, con cuántas estaciones arrastra, en lugar de una alerta por cada cliente. *(Hereda el interruptor de "Sesión caída".)* |
 | **AP sin estaciones** | El AP sigue respondiendo, pero se quedó sin ninguna de sus estaciones durante más de dos minutos. Solo avisa de un AP que tuvo al menos dos. Un cambio de canal por DFS vacía el sector un minuto y no llega a avisar. *(Hereda el interruptor de "Sesión caída".)* |
+| **Caída en grupo** | Caen **tres o más estaciones del mismo AP en menos de tres minutos** y el AP sigue respondiendo. Se avisa **una vez por el AP** en lugar de una alerta por estación, y el aviso sigue al grupo: suma las que caen después y resta las que vuelven. No dice que sea un corte de luz, solo que coinciden: con **Etiquetar…** se abre la [etiqueta en grupo](./interfaz/estaciones#en-grupo-desde-el-ap) del AP con las del grupo ya marcadas. Las que etiquetes dejan de contar en el aviso. *(Hereda el interruptor de "Sesión caída".)* |
 | **Referentes sin respuesta** | Un destino de [Referentes](./interfaz/detectados-y-otros#referentes-lo-que-miras-para-contrastar) con la vigilancia encendida dejó de responder al ping. Avisa tras dos comprobaciones fallidas seguidas, y nunca de uno que no haya respondido nunca. |
 | **La IP de un equipo vigilado la ocupa otro** | Esa IP responde, pero detrás hay otra MAC. *(Hereda el interruptor de "Referentes sin respuesta".)* |
 | **Sesión caída** | Una estación que estaba en línea deja de responder. Lo que nunca llegó a conectar no se avisa. |

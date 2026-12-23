@@ -45,6 +45,11 @@ From an AP, **Label its absent devices** puts the same label on its stations
 that went down, and you uncheck the ones that did not go down for that reason.
 **No power** arrives, and **Retired** is gone: **Suspended** takes its place.
 
+**[Group outage](./sentinel#what-it-watches).** When three or more stations of
+the same AP go down at once and the AP is still online, the sentinel alerts once
+for the AP, and from the alert, with **Label…**, you mark them as **No power** or
+another label.
+
 **[New sentinel alerts](./sentinel).** **Node down**: all the APs of a node
 go down at once, and you get one alert for the node. **AP without stations**:
 the AP answers, but has had none of its stations for more than two minutes.

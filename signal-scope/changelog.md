@@ -45,6 +45,11 @@ Desde un AP, **Etiquetar a sus ausentes** pone la misma etiqueta a sus
 estaciones caídas, y desmarcas las que no cayeron por esa causa. Llega **Sin
 energía**, y **De baja** se retira: la asume **Suspendido**.
 
+**[Caída en grupo](./centinela#que-vigila).** Si caen a la vez tres o más
+estaciones del mismo AP y el AP sigue en línea, el centinela avisa una vez por
+el AP, y desde el aviso, con **Etiquetar…**, las marcas como **Sin energía** u
+otra etiqueta.
+
 **[Nuevos avisos del centinela](./centinela).** **Nodo caído**: todos los AP
 de un nodo caen a la vez, y se avisa una vez por el nodo. **AP sin
 estaciones**: el AP responde, pero se quedó sin ninguna estación durante más

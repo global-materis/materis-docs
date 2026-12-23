@@ -198,6 +198,11 @@ ausentes, y al propio AP si también cayó. Todas salen marcadas: desmarca las
 que no cayeron por esa causa, elige la etiqueta (por defecto **Sin energía**) y
 pulsa **Etiquetar**. Cada equipo pierde la etiqueta cuando vuelve él.
 
+Si el centinela vio caer a la vez a varias, el aviso
+[Caída en grupo](../centinela#que-vigila) trae **Etiquetar…**, que abre esta
+misma lista con las del grupo marcadas y las que ya estaban ausentes por otra
+causa desmarcadas.
+
 ### Ocultar Ausente y Cerrar sesión
 
 - **Ocultar Ausente** solo aparece con el equipo **ausente**. Lo quita de la tabla sin
