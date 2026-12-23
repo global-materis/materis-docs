@@ -124,8 +124,9 @@ al rojo por inercia.
 
 Con el equipo ausente, la misma pestaña ofrece además el
 [motivo de la ausencia](./interfaz/estaciones#motivo-de-la-ausencia)
-(Suspendido, Técnico, De baja), una etiqueta informativa que se quita sola
-cuando el equipo vuelve.
+(Suspendido, Técnico, Sin energía), una etiqueta que se quita sola cuando el
+equipo vuelve. En un AP puedes ponerla
+[a todos sus ausentes de una vez](./interfaz/estaciones#en-grupo-desde-el-ap).
 
 ### Silenciar notificaciones
 

@@ -164,8 +164,8 @@ it finds it at another IP. Its chip says what is going on (*Searching*,
 [When a device goes absent](./interface/stations#when-a-device-goes-absent).
 
 **Reason for absence**: the label you put on an absent device when you know
-why it is not there: *Suspended*, *Technical* or *Retired*. It is
-informational and clears itself when the device comes back.
+why it is not there: *Suspended*, *Technical* or *No power*. It clears
+itself when the device comes back, and from an AP it goes on all its absent devices at once.
 
 **Needs your attention**: the state of a session the app cannot resolve on its
 own (unknown IP, rejected account or possible replacement). The app pauses

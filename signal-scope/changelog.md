@@ -40,6 +40,11 @@ ahora dice **«se ha conectado»**, también la de uno con motivo de la ausencia
 Se retiran **«Un AP cambió de IP»** —la app lo reconecta sola y te lo dice— y
 **«Volvió un equipo etiquetado»**.
 
+**[Motivo de la ausencia en grupo](./interfaz/estaciones#en-grupo-desde-el-ap).**
+Desde un AP, **Etiquetar a sus ausentes** pone la misma etiqueta a sus
+estaciones caídas, y desmarcas las que no cayeron por esa causa. Llega **Sin
+energía**, y **De baja** se retira: la asume **Suspendido**.
+
 **[Nuevos avisos del centinela](./centinela).** **Nodo caído**: todos los AP
 de un nodo caen a la vez, y se avisa una vez por el nodo. **AP sin
 estaciones**: el AP responde, pero se quedó sin ninguna estación durante más

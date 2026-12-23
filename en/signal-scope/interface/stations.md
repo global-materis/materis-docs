@@ -181,11 +181,23 @@ All of this works the same for an [access point](./access-points).
 ### Reason for absence
 
 Only shown while the device is **absent**. If you know why it is not there, you
-mark it as **Suspended**, **Technical** or **Retired** (with **Absent** the app
-says it). The Session cell shows your label instead of "Absent".
+mark it as **Suspended**, **Technical** or **No power** (with **Absent** the
+app says it). The Session cell shows your label instead of "Absent".
 
-- The label is **informational**: the app keeps trying to connect. To make it
+- The label **stops nothing**: the app keeps trying to connect. To make it
   stop, use **Close session**.
+- It gives the sentinel the context it cannot see: that device's notifications
+  stay quiet while it lasts.
+- It clears itself when the device comes back.
+
+#### As a group, from the AP
+
+When a sector loses power, several stations of the same AP go down at once. In
+the AP's session window, **Label its absent devices** lists its absent
+stations, and the AP itself if it went down too. All of them start checked:
+uncheck the ones that did not go down for that reason, pick the label (**No
+power** by default) and press **Label**. Each device loses the label when it
+comes back.
 
 ### Hide while absent and Close session
 

@@ -160,8 +160,8 @@ en otra IP. Su chip dice qué está pasando (*Buscándolo*, *Posible corte*,
 [Cuando un equipo se ausenta](./interfaz/estaciones#cuando-un-equipo-se-ausenta).
 
 **Motivo de la ausencia**: la etiqueta que pones a un equipo ausente cuando
-sabes por qué no está: *Suspendido*, *Técnico* o *De baja*. Es informativa y
-se quita sola cuando el equipo vuelve.
+sabes por qué no está: *Suspendido*, *Técnico* o *Sin energía*. Se quita
+sola cuando el equipo vuelve, y desde un AP se pone a todos sus ausentes a la vez.
 
 **Requiere tu intervención**: el estado de una sesión que la app no puede
 resolver sola (IP desconocida, cuenta rechazada o posible reemplazo). La app

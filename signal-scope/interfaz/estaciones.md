@@ -181,11 +181,22 @@ Todo esto vale igual para un [punto de acceso](./puntos-de-acceso).
 ### Motivo de la ausencia
 
 Solo aparece mientras el equipo está **ausente**. Si sabes por qué no está, lo
-marcas como **Suspendido**, **Técnico** o **De baja** (con **Ausente** lo dice
-la app). La celda de Sesión muestra tu etiqueta en lugar de «Ausente».
+marcas como **Suspendido**, **Técnico** o **Sin energía** (con **Ausente** lo
+dice la app). La celda de Sesión muestra tu etiqueta en lugar de «Ausente».
 
-- La etiqueta es **informativa**: la app sigue intentando conectarse. Para que
+- La etiqueta **no detiene nada**: la app sigue intentando conectarse. Para que
   deje de intentarlo, usa **Cerrar sesión**.
+- Le da al centinela el contexto que no puede ver: calla las notificaciones de
+  ese equipo mientras dure.
+- Se quita sola cuando el equipo vuelve.
+
+#### En grupo, desde el AP
+
+Si se va la luz en un sector, caen a la vez varias estaciones del mismo AP. En
+la ventana de sesión del AP, **Etiquetar a sus ausentes** lista sus estaciones
+ausentes, y al propio AP si también cayó. Todas salen marcadas: desmarca las
+que no cayeron por esa causa, elige la etiqueta (por defecto **Sin energía**) y
+pulsa **Etiquetar**. Cada equipo pierde la etiqueta cuando vuelve él.
 
 ### Ocultar Ausente y Cerrar sesión
 

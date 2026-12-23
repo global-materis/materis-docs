@@ -40,6 +40,11 @@ device's return now reads **"is online"**, including one with a reason for
 absence. **"An AP changed its IP"** —the app reconnects it on its own and tells
 you— and **"A labeled device came back"** are retired.
 
+**[Reason for absence as a group](./interface/stations#as-a-group-from-the-ap).**
+From an AP, **Label its absent devices** puts the same label on its stations
+that went down, and you uncheck the ones that did not go down for that reason.
+**No power** arrives, and **Retired** is gone: **Suspended** takes its place.
+
 **[New sentinel alerts](./sentinel).** **Node down**: all the APs of a node
 go down at once, and you get one alert for the node. **AP without stations**:
 the AP answers, but has had none of its stations for more than two minutes.

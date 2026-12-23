@@ -125,8 +125,9 @@ one out of momentum.
 
 With the device absent, the same tab also offers the
 [reason for absence](./interface/stations#reason-for-absence) (Suspended,
-Technical, Retired), an informational label that clears itself when the
-device comes back.
+Technical, No power), a label that clears itself when the device comes back.
+On an AP you can put it
+[on all its absent devices at once](./interface/stations#as-a-group-from-the-ap).
 
 ### Mute notifications
 
