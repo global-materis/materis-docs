@@ -197,8 +197,8 @@ says it). The Session cell shows your label instead of "Absent".
   as an assisted station; if not, it leaves the table.
 - With a reason set, the app does not ask you to step in for that device,
   because you already know what is going on.
-- It is saved in the project and **clears itself when the device comes back**,
-  with a notification in the bell: *"A labeled device came back"*.
+- It is saved in the project and **clears itself when the device comes back**.
+  Its return is notified like any device's: *"&lt;device&gt; is online"*.
 
 ### Notify on reconnection
 
@@ -297,8 +297,7 @@ and **the app takes care of getting it back**:
 - If it **changed IP**, the app looks for it in its AP's station list, in the
   other APs' lists and via ARP on this PC's network. If it finds it, and on
   logging in confirms it is the same device, it reconnects at the new IP on its
-  own and tells you. If the one that changed IP is an **AP**, it also leaves a
-  notification in the bell, because for an AP that is not normal. An absence label
+  own and tells you. An absence label
   you set by hand does not stop the search, and it clears itself when the
   device comes back.
 

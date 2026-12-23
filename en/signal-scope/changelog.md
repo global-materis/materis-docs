@@ -35,7 +35,10 @@ notifies every time the device comes back, until you remove it; devices marked
 
 **No internet access.** A new notification tells you when your local network
 answers but the internet doesn't. «Connection lost» now also covers the main
-router going down, and the network coming back is no longer notified.
+router going down, and the network coming back is no longer notified. A
+device's return now reads **"is online"**, including one with a reason for
+absence. **"An AP changed its IP"** —the app reconnects it on its own and tells
+you— and **"A labeled device came back"** are retired.
 
 **[New sentinel alerts](./sentinel).** **Node down**: all the APs of a node
 go down at once, and you get one alert for the node. **AP without stations**:

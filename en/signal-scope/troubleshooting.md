@@ -35,10 +35,7 @@ included.
 The app looks for it on its own in its AP's station list, in the other APs'
 lists and via ARP on this PC's network. If it finds it, it reconnects at the
 new IP without losing name, baseline or credentials, because each device's
-identity is its **MAC**. A scan that sees it at another IP does the same. When
-the device that changed its IP is an AP, you also get the notification *"An AP
-changed its IP"*: for an AP that is unusual, and it is worth checking whether
-its address should be fixed.
+identity is its **MAC**. A scan that sees it at another IP does the same.
 
 If there is no way to find it, the app pauses the session and asks you for the
 new IP: the Session chip turns **violet** and you type the address in the

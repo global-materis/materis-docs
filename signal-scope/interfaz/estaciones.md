@@ -197,8 +197,8 @@ la app). La celda de Sesión muestra tu etiqueta en lugar de «Ausente».
   como estación asistida; si no, sale de la tabla.
 - Con un motivo puesto, la app no te pide intervenir por ese equipo, porque ya
   sabes lo que pasa.
-- Se guarda en el proyecto y **se quita sola cuando el equipo vuelve**, con una
-  notificación en la campana: *"Volvió un equipo etiquetado"*.
+- Se guarda en el proyecto y **se quita sola cuando el equipo vuelve**. Su
+  vuelta se avisa como la de cualquier equipo: *"&lt;equipo&gt; se ha conectado"*.
 
 ### Avisar la reconexión
 
@@ -297,8 +297,7 @@ lectura y **la app se encarga de recuperarlo**:
 - Si **cambió de IP**, lo busca en la lista de estaciones de su AP, en la de los
   demás AP y por ARP en la red de esta PC. Si lo encuentra, y al entrar
   confirma que es el mismo equipo, se reconecta solo en la IP nueva y te lo
-  dice. Si el que cambió de IP es un **AP**, además deja una notificación en la
-  campana, porque en un AP no es lo normal. Una etiqueta de ausencia puesta a
+  dice. Una etiqueta de ausencia puesta a
   mano no impide la búsqueda, y se quita sola cuando el equipo vuelve.
 
 Mientras tanto, el chip de Sesión dice qué está pasando:

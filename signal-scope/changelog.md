@@ -35,7 +35,10 @@ ese modo.
 
 **Sin acceso a internet.** Una notificación nueva avisa cuando tu red local
 responde pero internet no. «Se perdió conexión» cubre ahora también el router
-principal caído, y la vuelta de la red ya no se avisa.
+principal caído, y la vuelta de la red ya no se avisa. La vuelta de un equipo
+ahora dice **«se ha conectado»**, también la de uno con motivo de la ausencia.
+Se retiran **«Un AP cambió de IP»** —la app lo reconecta sola y te lo dice— y
+**«Volvió un equipo etiquetado»**.
 
 **[Nuevos avisos del centinela](./centinela).** **Nodo caído**: todos los AP
 de un nodo caen a la vez, y se avisa una vez por el nodo. **AP sin

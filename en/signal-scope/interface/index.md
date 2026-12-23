@@ -50,7 +50,7 @@ neighboring controls that count different things:
 | **The bell** (notification tray) | What the app told you while you were working, with the time. Its counter is of **unread** notifications. | When you open it. A notification you have read does not come back. |
 | **The pulse** (service sentinel) | What is broken right now, and on how many devices. | On its own, when the fault clears. It is not dismissed by hand. |
 
-A "came back online" notification describes something that already happened, and
+An "is online" notification describes something that already happened, and
 reading it does not undo it. A loose cable, on the other hand, stays loose no
 matter how long you look at it. That is why there are two indicators. Both
 take you to the device with one click, and neither appears in the viewer of a

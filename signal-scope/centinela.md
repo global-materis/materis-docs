@@ -194,7 +194,7 @@ Referente. La de las estaciones que cayeron con su AP no se repite: vuelven con
 reconexión** desaparece de las Acciones de cada equipo, porque ya avisa de
 todos; los que marcaste siguen marcados y vuelven a verse al apagarlo.
 
-La salida se gobierna con el interruptor **"Volvió a conectarse"**, que está
+La salida se gobierna con el interruptor **"Un equipo se ha conectado"**, que está
 en **Preferencias → Alertas** para Windows y en **Preferencias → Mensajería**
 para cada destino. Ese interruptor apaga la **salida**; las notificaciones que pusiste
 en cada equipo se conservan.
@@ -242,10 +242,8 @@ Lo que llega a la campana:
 
 | Notificación | Cuándo |
 |---|---|
-| **Volvió a conectarse** | Volvió un equipo al que le pusiste [Avisar la reconexión](#avisar-la-reconexion), o cualquiera con **Avisar cuando vuelve un equipo caído** encendido. Los que vuelven de un [corte de energía](#corte-de-energia) no se avisan uno por uno: los nombra el aviso del corte. |
+| **{nombre} se ha conectado** | Volvió un equipo al que le pusiste [Avisar la reconexión](#avisar-la-reconexion), o cualquiera con **Avisar cuando vuelve un equipo caído** encendido. Los que vuelven de un [corte de energía](#corte-de-energia) no se avisan uno por uno: los nombra el aviso del corte. |
 | **Requiere tu intervención** | La app pausó una sesión que no puede resolver sola: IP desconocida, cuenta rechazada o posible reemplazo. Ver [qué hacer](./interfaz/estaciones#cuando-la-app-necesita-que-intervengas). |
-| **Volvió un equipo etiquetado** | Volvió un equipo con [motivo de la ausencia](./interfaz/estaciones#motivo-de-la-ausencia); la etiqueta se quita sola. |
-| **Un AP cambió de IP** | La app encontró al AP en su IP nueva y se reconectó sola. En un AP no es lo normal: revisa si su dirección debería ser fija. |
 | **Se perdió conexión** | No se puede acceder a ningún equipo: tu PC se quedó sin red, o casi todos los equipos cayeron a la vez y el router por el que se llega a ellos tampoco contesta. Es **una sola notificación** en lugar de una por cada equipo que deja de contestar. Cuando la red vuelve, los equipos se reconectan solos y no se avisa. |
 | **Sin acceso a internet** | Tu red local responde, pero internet no. Puede traer resultados inesperados con las sesiones o las inspecciones fuera de tu red. Se comprueba cada minuto y avisa tras dos fallos seguidos; la vuelta no se avisa. |
 | **Corte de energía** | Varios equipos se reiniciaron a la vez. Ver [abajo](#corte-de-energia). |
@@ -292,7 +290,7 @@ reiniciado no genera notificación: queda en su Log.
 Con **Avisar cuando vuelve un equipo caído** encendido, los que vuelven de un
 corte no avisan uno por uno: la vuelta de un equipo que se reinició espera a
 saber si fue un corte, y si lo fue, la cuenta el aviso del corte. Si no lo
-fue, su «volvió a conectarse» llega con esos dos minutos de retraso. Lo que
+fue, su «se ha conectado» llega con esos dos minutos de retraso. Lo que
 pediste para un equipo en sus Acciones sale siempre, y uno que vuelve después
 del aviso del corte avisa por su cuenta.
 

@@ -75,9 +75,7 @@ Stations, as [Assisted Stations](./stations#assisted-stations).
 
 ::: tip If an AP changes IP
 The app looks for it through the IP its stations declare (airOS) or via ARP on
-this PC's network, reconnects on its own and leaves a notification in the bell:
-*"&lt;AP&gt; changed its IP"*. For an AP that is not normal, so check whether
-its address should be fixed. While an AP is absent, its stations wait for it
+this PC's network, reconnects on its own and tells you. While an AP is absent, its stations wait for it
 to come back.
 :::
 

@@ -77,9 +77,7 @@ Estaciones, como [Estaciones Asistidas](./estaciones#estaciones-asistidas).
 
 ::: tip Si un AP cambia de IP
 La app lo busca por la IP que declaran sus estaciones (airOS) o por ARP en la
-red de esta PC, se reconecta sola y deja una notificación en la campana:
-*"&lt;AP&gt; cambió de IP"*. En un AP no es lo normal, así que conviene revisar
-si su dirección debería ser fija. Mientras un AP está ausente, sus estaciones
+red de esta PC, se reconecta sola y te lo dice. Mientras un AP está ausente, sus estaciones
 esperan a que vuelva.
 :::
 

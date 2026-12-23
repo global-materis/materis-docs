@@ -34,9 +34,7 @@ completo, MAC incluida.
 La app lo busca sola en la lista de estaciones de su AP, en la de los demás AP
 y por ARP en la red de esta PC. Si lo encuentra, se reconecta en la IP nueva
 sin perder nombre, línea base ni credenciales, porque la identidad de cada
-equipo es su **MAC**. Un escaneo que lo vea en otra IP hace lo mismo. Cuando el
-que cambió de IP es un AP, además te llega la notificación *"Un AP cambió de IP"*: en
-un AP no es lo normal, y conviene revisar si su dirección debería ser fija.
+equipo es su **MAC**. Un escaneo que lo vea en otra IP hace lo mismo.
 
 Si no hay forma de encontrarlo, la app pausa la sesión y te pide la IP nueva:
 el chip de Sesión se pone **violeta** y escribes la dirección en la pestaña
