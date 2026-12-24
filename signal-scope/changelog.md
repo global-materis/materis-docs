@@ -33,12 +33,11 @@ no avisa. **Avisar la reconexión** de cada equipo queda en un solo modo: avisa
 cada vez que vuelve, hasta que lo quites; los marcados con «Una vez» pasan a
 ese modo.
 
-**Sin acceso a internet.** Una notificación nueva avisa cuando tu red local
-responde pero internet no. «Se perdió conexión» cubre ahora también el router
-principal caído, y la vuelta de la red ya no se avisa. La vuelta de un equipo
-ahora dice **«se ha conectado»**, también la de uno con motivo de la ausencia.
-Se retiran **«Un AP cambió de IP»** —la app lo reconecta sola y te lo dice— y
-**«Volvió un equipo etiquetado»**.
+**Menos notificaciones.** La vuelta de un equipo ahora dice **«se ha
+conectado»**, también la de uno con motivo de la ausencia. Se retiran **«Un AP
+cambió de IP»** —la app lo reconecta sola y te lo dice—, **«Volvió un equipo
+etiquetado»** y **«Se perdió conexión»**: cuando tu PC se queda sin red, Windows
+ya te lo dice, y la app sigue sin buscar a nadie hasta que la red vuelve.
 
 **[Motivo de la ausencia en grupo](./interfaz/estaciones#en-grupo-desde-el-ap).**
 Desde un AP, **Etiquetar a sus ausentes** pone la misma etiqueta a sus

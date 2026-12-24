@@ -33,12 +33,12 @@ notifies. Each device's **Notify on reconnection** keeps a single mode: it
 notifies every time the device comes back, until you remove it; devices marked
 «Once» move to that mode.
 
-**No internet access.** A new notification tells you when your local network
-answers but the internet doesn't. «Connection lost» now also covers the main
-router going down, and the network coming back is no longer notified. A
-device's return now reads **"is online"**, including one with a reason for
-absence. **"An AP changed its IP"** —the app reconnects it on its own and tells
-you— and **"A labeled device came back"** are retired.
+**Fewer notifications.** A device's return now reads **"is online"**,
+including one with a reason for absence. **"An AP changed its IP"** —the app
+reconnects it on its own and tells you—, **"A labeled device came back"** and
+**"Connection lost"** are retired: when your PC loses its network, Windows
+already tells you, and the app still looks for nobody until the network is
+back.
 
 **[Reason for absence as a group](./interface/stations#as-a-group-from-the-ap).**
 From an AP, **Label its absent devices** puts the same label on its stations

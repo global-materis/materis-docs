@@ -253,8 +253,6 @@ What reaches the bell:
 |---|---|
 | **{name} is online** | A device you set [Notify on reconnection](#notify-on-reconnection) on came back, or any device with **Notify when a fallen device comes back** on. Devices coming back from a [power outage](#power-outage) are not notified one by one: the outage notification names them. |
 | **Needs your attention** | The app paused a session it cannot solve on its own: unknown IP, account rejected or possible replacement. See [what to do](./interface/stations#when-the-app-needs-you-to-step-in). |
-| **Connection lost** | No device can be reached: your PC lost its network, or almost every device went down at once and the router they are reached through doesn't answer either. It is **a single notification** instead of one per device that stops answering. When the network is back, the devices reconnect on their own and nothing is notified. |
-| **No internet access** | Your local network answers, but the internet doesn't. It may cause unexpected results with sessions or checks outside your network. It is checked every minute and notifies after two misses in a row; the return is not notified. |
 | **Power outage** | Several devices restarted at once. See [below](#power-outage). |
 | **A new device connected** | A device that isn't a radio and that the network didn't know connected to one of your APs. Only with **Watch other devices** on in Preferences → Network. See [Other devices](./interface/stations#other-devices). |
 

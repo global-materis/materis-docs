@@ -246,8 +246,6 @@ Lo que llega a la campana:
 |---|---|
 | **{nombre} se ha conectado** | Volvió un equipo al que le pusiste [Avisar la reconexión](#avisar-la-reconexion), o cualquiera con **Avisar cuando vuelve un equipo caído** encendido. Los que vuelven de un [corte de energía](#corte-de-energia) no se avisan uno por uno: los nombra el aviso del corte. |
 | **Requiere tu intervención** | La app pausó una sesión que no puede resolver sola: IP desconocida, cuenta rechazada o posible reemplazo. Ver [qué hacer](./interfaz/estaciones#cuando-la-app-necesita-que-intervengas). |
-| **Se perdió conexión** | No se puede acceder a ningún equipo: tu PC se quedó sin red, o casi todos los equipos cayeron a la vez y el router por el que se llega a ellos tampoco contesta. Es **una sola notificación** en lugar de una por cada equipo que deja de contestar. Cuando la red vuelve, los equipos se reconectan solos y no se avisa. |
-| **Sin acceso a internet** | Tu red local responde, pero internet no. Puede traer resultados inesperados con las sesiones o las inspecciones fuera de tu red. Se comprueba cada minuto y avisa tras dos fallos seguidos; la vuelta no se avisa. |
 | **Corte de energía** | Varios equipos se reiniciaron a la vez. Ver [abajo](#corte-de-energia). |
 | **Se conectó un dispositivo nuevo** | Un equipo que no es un radio y que la red no conocía se conectó a uno de tus AP. Solo con **Vigilar otros dispositivos** encendido en Preferencias → Red. Ver [Otros dispositivos](./interfaz/estaciones#otros-dispositivos). |
 
